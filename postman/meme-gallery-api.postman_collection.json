@@ -1,0 +1,32 @@
+{
+  "info": {
+    "name": "Meme Gallery API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET all memes",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/memes"
+      }
+    },
+    {
+      "name": "POST new meme",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Coding Cat\",\n  \"url\": \"https://i.imgur.com/codingcat.jpg\"\n}"
+        },
+        "url": "http://localhost:3000/memes"
+      }
+    }
+  ]
+}
