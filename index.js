@@ -41,12 +41,7 @@ app.post("/memes", async (req, res) => {
   return res.status(201).json(newMeme);
 });
 
-// Health check
-app.get("/", (req, res) => {
-  res.json({ status: "ok" });
-});
-
-const PORT = process.env.PORT || 3000;
+const PORT = 3000;
 app.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}`);
 });
